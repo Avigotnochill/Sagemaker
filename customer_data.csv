@@ -1,0 +1,9 @@
+customer_id,order_id,product_id,category,quantity,price,order_ts
+C1,O1,Tree,decor,1,120,2025-12-01
+C1,O2,Lights,decor,2,40,2025-12-03
+C2,O3,Cake,food,1,30,2025-12-02
+C2,O4,Toys,toys,3,60,2025-12-05
+C3,O5,Tree,decor,1,120,2025-12-01
+C3,O6,Cake,food,2,60,2025-12-04
+C4,O7,Toys,toys,2,40,2025-12-06
+C4,O8,Lights,decor,1,20,2025-12-07
